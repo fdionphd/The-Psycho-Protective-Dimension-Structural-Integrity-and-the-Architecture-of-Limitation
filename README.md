@@ -3,7 +3,7 @@
 > Research Paper
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18398506.svg)](https://doi.org/10.5281/zenodo.18398506) 
-[![Author](https://img.shields.io/badge/Author-F._Dion%2C_Ph.D.-blue)](https://www.fdion.phd/)
+[![Author](https://img.shields.io/badge/Author-Dion_Fryson%2C_PhD-blue)](https://www.fdion.phd/)
 
 ---
 
@@ -39,7 +39,7 @@ Find the full compilation with [Quantum Mindfulness: Explained (5 book series)](
 ## 📜 Citation
 If you use this work, please cite it as:
 
-> F. Dion, Ph.D. (2024). *The Psycho-Protective Dimension: Structural Integrity and the Architecture of Limitation*. TUOS Press. https://doi.org/10.5281/zenodo.18398506
+> Dion Fryson, Ph.D. (2024). *The Psycho-Protective Dimension: Structural Integrity and the Architecture of Limitation*. TUOS Press. https://doi.org/10.5281/zenodo.18398506
 
 ---
 

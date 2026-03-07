@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2025-05-15
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398506
 **Subject:** Consciousness Studies
@@ -205,4 +205,4 @@ Ultimately, the development of the Psycho-Protective Dimension represents a jour
 ***
 
 **Formal Citation:**
-F. Dion, Ph.D. (2024). *The Psycho-Protective Dimension: Structural Integrity and the Architecture of Limitation*. TUOS Press. https://doi.org/10.5281/zenodo.18398506
+Dion Fryson, Ph.D. (2024). *The Psycho-Protective Dimension: Structural Integrity and the Architecture of Limitation*. TUOS Press. https://doi.org/10.5281/zenodo.18398506
